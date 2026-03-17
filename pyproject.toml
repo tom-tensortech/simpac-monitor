@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simpac"
+version = "0.1.0"
+description = "SIMPAC climate chamber monitor and control tools"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Chu-Rong Chen" }
+]
+dependencies = [
+  "matplotlib>=3.7",
+  "numpy>=1.24",
+  "PyQt5>=5.15"
+]
+
+[tool.setuptools]
+py-modules = [
+  "chamber_commands",
+  "monitor",
+  "qt_dashboard",
+  "plotter",
+  "run_manual",
+  "run_program",
+  "status",
+  "stop",
+  "utils",
+  "smoke_test",
+  "readout",
+  "simple_test"
+]

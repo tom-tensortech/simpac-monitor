@@ -1,0 +1,11 @@
+name: simpac
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pip
+  - matplotlib>=3.7
+  - numpy>=1.24
+  - pyqt>=5.15
+  - pip:
+      - PyQt5>=5.15
